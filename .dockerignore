@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+.env
+data/
+tmp/
+logs/
+.venv/
+node_modules/
+frontend/node_modules/
+.pytest_cache/
+htmlcov/
+.coverage
+.git
